@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "Olist_ETL", "Olist_ETL\Olist_ETL.dtproj", "{E7540E4F-DD27-083E-7F20-4188C42E3AD4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E7540E4F-DD27-083E-7F20-4188C42E3AD4}.Development|Default.ActiveCfg = Development
+		{E7540E4F-DD27-083E-7F20-4188C42E3AD4}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {46AC2C63-C32D-4AF0-8B16-1F6E3DE04E55}
+	EndGlobalSection
+EndGlobal
