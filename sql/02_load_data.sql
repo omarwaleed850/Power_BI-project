@@ -2,7 +2,7 @@
 -- Edit @path to the folder that contains the data_cleaned CSV files (SQL Server must be able to read it).
 USE Olist_DW;
 GO
-DECLARE @path NVARCHAR(400) = N'C:\Olist_ML_Project\data_cleaned\';
+DECLARE @path NVARCHAR(400) = N'C:\OlistData\data cleaned\';
 DECLARE @sql  NVARCHAR(MAX);
 
 -- Order matters: dimensions first, then facts (foreign keys)
