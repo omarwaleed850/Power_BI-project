@@ -82,7 +82,7 @@
                     <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
-                    <SSIS:Property SSIS:Name="Value">Data Source=localhost\SQLEXPRESS;Initial Catalog=Olist_DW;Provider=SQLNCLI11.1;Integrated Security=SSPI;Application Name=SSIS-Package-{42C61414-25B4-4D80-994E-311A853DC1F9}localhost\SQLEXPRESS.Olist_DW;Auto Translate=False;</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Value">Data Source=localhost\SQLEXPRESS;Initial Catalog=Olist_DW;Provider=MSOLEDBSQL19;Integrated Security=SSPI;TrustServerCertificate=True;Application Name=SSIS-Package-{42C61414-25B4-4D80-994E-311A853DC1F9}localhost\SQLEXPRESS.Olist_DW;Auto Translate=False;</SSIS:Property>
                     <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
@@ -445,7 +445,7 @@
                     <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
-                    <SSIS:Property SSIS:Name="Value">Data Source=localhost\SQLEXPRESS;Initial Catalog=Olist_DW;Provider=SQLNCLI11.1;Integrated Security=SSPI;Application Name=SSIS-Category_Translation-{04B1AA8F-A9C3-44F6-9D0E-0EA83819D60D}localhost\SQLEXPRESS.Olist_DW;Auto Translate=False;</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Value">Data Source=localhost\SQLEXPRESS;Initial Catalog=Olist_DW;Provider=MSOLEDBSQL19;Integrated Security=SSPI;TrustServerCertificate=True;Application Name=SSIS-Category_Translation-{04B1AA8F-A9C3-44F6-9D0E-0EA83819D60D}localhost\SQLEXPRESS.Olist_DW;Auto Translate=False;</SSIS:Property>
                     <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
@@ -806,7 +806,7 @@
                     <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
-                    <SSIS:Property SSIS:Name="Value">Data Source=localhost\SQLEXPRESS;Initial Catalog=Olist_DW;Provider=SQLNCLI11.1;Integrated Security=SSPI;Application Name=SSIS-Products-{A227A6C7-C6B8-4190-8FA8-507D32B49FF9}localhost\SQLEXPRESS.Olist_DW;Auto Translate=False;</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Value">Data Source=localhost\SQLEXPRESS;Initial Catalog=Olist_DW;Provider=MSOLEDBSQL19;Integrated Security=SSPI;TrustServerCertificate=True;Application Name=SSIS-Products-{A227A6C7-C6B8-4190-8FA8-507D32B49FF9}localhost\SQLEXPRESS.Olist_DW;Auto Translate=False;</SSIS:Property>
                     <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
@@ -1167,7 +1167,7 @@
                     <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
-                    <SSIS:Property SSIS:Name="Value">Data Source=localhost\SQLEXPRESS;Initial Catalog=Olist_DW;Provider=SQLNCLI11.1;Integrated Security=SSPI;Application Name=SSIS-Orders-{19867F0F-12CB-4B9F-8A3D-4289B6ECA094}localhost\SQLEXPRESS.Olist_DW;Auto Translate=False;</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Value">Data Source=localhost\SQLEXPRESS;Initial Catalog=Olist_DW;Provider=MSOLEDBSQL19;Integrated Security=SSPI;TrustServerCertificate=True;Application Name=SSIS-Orders-{19867F0F-12CB-4B9F-8A3D-4289B6ECA094}localhost\SQLEXPRESS.Olist_DW;Auto Translate=False;</SSIS:Property>
                     <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
@@ -1528,7 +1528,7 @@
                     <SSIS:Property SSIS:Name="IncludeInDebugDump">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Required">0</SSIS:Property>
                     <SSIS:Property SSIS:Name="Sensitive">0</SSIS:Property>
-                    <SSIS:Property SSIS:Name="Value">Data Source=localhost\SQLEXPRESS;Initial Catalog=Olist_DW;Provider=SQLNCLI11.1;Integrated Security=SSPI;Application Name=SSIS-Order-Items-{CBE99AAA-3E05-415D-AECD-FB3542E6E982}localhost\SQLEXPRESS.Olist_DW;Auto Translate=False;</SSIS:Property>
+                    <SSIS:Property SSIS:Name="Value">Data Source=localhost\SQLEXPRESS;Initial Catalog=Olist_DW;Provider=MSOLEDBSQL19;Integrated Security=SSPI;TrustServerCertificate=True;Application Name=SSIS-Order-Items-{CBE99AAA-3E05-415D-AECD-FB3542E6E982}localhost\SQLEXPRESS.Olist_DW;Auto Translate=False;</SSIS:Property>
                     <SSIS:Property SSIS:Name="DataType">18</SSIS:Property>
                   </SSIS:Properties>
                 </SSIS:Parameter>
