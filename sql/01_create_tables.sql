@@ -18,7 +18,7 @@ GO
 USE Olist_DW;
 GO
 
--- 1. جدول أبعاد العملاء (من ملف olist_customers_dataset.csv)
+-- 1. Customer dimension table (from olist_customers_dataset.csv)
 CREATE TABLE Dim_Customers (
     customer_id VARCHAR(50) PRIMARY KEY,
     customer_unique_id VARCHAR(50),
@@ -27,13 +27,13 @@ CREATE TABLE Dim_Customers (
     customer_state VARCHAR(10)
 );
 
--- 2. جدول ترجمة الفئات (من ملف product_category_name_translation.csv)
+-- 2. Category translation table (from product_category_name_translation.csv)
 CREATE TABLE Dim_Category_Translation (
     product_category_name NVARCHAR(100) PRIMARY KEY,
     product_category_name_english NVARCHAR(100)
 );
 
--- 3. جدول أبعاد المنتجات (من ملف olist_products_dataset.csv)
+-- 3. Product dimension table (from olist_products_dataset.csv)
 CREATE TABLE Dim_Products (
     product_id VARCHAR(50) PRIMARY KEY,
     product_category_name NVARCHAR(100),
@@ -43,7 +43,7 @@ CREATE TABLE Dim_Products (
     product_width_cm FLOAT
 );
 
--- 4. جدول الطلبات الرئيسي (من ملف olist_orders_dataset.csv)
+-- 4. Main orders table (from olist_orders_dataset.csv)
 CREATE TABLE Fact_Orders (
     order_id VARCHAR(50) PRIMARY KEY,
     customer_id VARCHAR(50) FOREIGN KEY REFERENCES Dim_Customers(customer_id),
@@ -51,12 +51,12 @@ CREATE TABLE Fact_Orders (
     order_purchase_timestamp DATETIME,
     order_estimated_delivery_date DATETIME,
     order_delivered_customer_date DATETIME,
-    delivery_delay_days INT,        -- الفرق بالأيام بين الوصول الفعلي والمتوقع
-    is_late INT,                    -- 1 لو متأخر، 0 لو في ميعاده
-    is_canceled_or_returned INT     -- 1 لو ملغي أو مرتجع، 0 لو سليم
+    delivery_delay_days INT,        -- difference in days between actual and estimated delivery
+    is_late INT,                    -- 1 if late, 0 if on time
+    is_canceled_or_returned INT     -- 1 if canceled or returned, 0 otherwise
 );
 
--- 5. جدول تفاصيل المنتجات جوه كل طلب (من ملف olist_order_items_dataset.csv)
+-- 5. Order item details table (from olist_order_items_dataset.csv)
 CREATE TABLE Fact_Order_Items (
     order_id VARCHAR(50) FOREIGN KEY REFERENCES Fact_Orders(order_id),
     order_item_id INT,
