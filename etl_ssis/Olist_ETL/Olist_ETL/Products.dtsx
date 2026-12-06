@@ -25,7 +25,7 @@
         <DTS:ConnectionManager
           DTS:ConnectRetryCount="1"
           DTS:ConnectRetryInterval="5"
-          DTS:ConnectionString="Data Source=localhost\SQLEXPRESS;Initial Catalog=Olist_DW;Provider=SQLNCLI11.1;Integrated Security=SSPI;Application Name=SSIS-Products-{A227A6C7-C6B8-4190-8FA8-507D32B49FF9}localhost\SQLEXPRESS.Olist_DW;Auto Translate=False;" />
+          DTS:ConnectionString="Data Source=localhost\SQLEXPRESS;Initial Catalog=Olist_DW;Provider=MSOLEDBSQL19;Integrated Security=SSPI;TrustServerCertificate=True;Application Name=SSIS-Products-{A227A6C7-C6B8-4190-8FA8-507D32B49FF9}localhost\SQLEXPRESS.Olist_DW;Auto Translate=False;" />
       </DTS:ObjectData>
     </DTS:ConnectionManager>
     <DTS:ConnectionManager
