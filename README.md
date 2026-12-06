@@ -30,6 +30,7 @@ The business problem: late deliveries hurt customers. We measure how many orders
 | `ml/Olist_Late_Delivery_ML.ipynb` | The notebook that trains and evaluates the late-delivery models |
 | `late_delivery_predictions.csv` | Late-risk score per test order, written by the notebook |
 | `docs/Olist_Final_Report.pdf` | The written report for the course |
+| `docs/Olist_Project_Documentation.pdf` | Project documentation: every part explained end to end, plus a short version to say out loud |
 | `screenshots/` | Dataset, SSMS schema and SSIS package screenshots used in the report |
 
 ## How to run it on Windows
