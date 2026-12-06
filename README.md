@@ -11,7 +11,7 @@ Business Intelligence course project on retail e-commerce, using the Brazilian E
 | `etl_ssis/` | SSIS solution `Olist_ETL.sln` with its 5 packages |
 | `etl_clean.py` | Python fallback for machines without Visual Studio: mirrors the same cleaning and writes `data_cleaned/` |
 | `sql/` | `01_create_tables.sql` builds the `Olist_DW` database and tables, `02_load_data.sql` bulk loads the cleaned CSVs |
-| `powerbi/` | The dashboard: `Olist_Dashboard.pbix` (Sales Overview, Geographic & Product Analysis) and `Olist_Dashboard_with_late_page.pbix` (same plus the Late Deliveries page) |
+| `powerbi/` | The dashboard: `Olist_Dashboard.pbix` (Sales Overview, Geographic & Product Analysis), `Olist_Dashboard_with_late_page.pbix` (same plus the Late Deliveries page), and `Olist_Dashboard_Omar_Submitted_2026-12-06_with_late_page.pbix` (the submitted dashboard, cancellations and returns page, plus the Late Deliveries page) |
 | `ml/` | Notebook for late-delivery prediction |
 | `late_delivery_predictions.csv` | Late-delivery risk per order, produced by the notebook |
 | `docs/` | The project report |
