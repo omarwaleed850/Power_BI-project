@@ -28,8 +28,10 @@ The business problem: late deliveries hurt customers. We measure how many orders
 | `sql/02_load_data.sql` | Bulk loads the cleaned CSVs into `Olist_DW` (the Python route) |
 | `powerbi/` | Four `.pbix` dashboard files (see below) |
 | `ml/Olist_Late_Delivery_ML.ipynb` | The notebook that trains and evaluates the late-delivery models |
+| `ml/Olist_Late_Delivery_ML_Explained.ipynb` | The same analysis written as a walk-through: one short code cell per step, the explanation in text, and each marking-sheet item mapped to a section |
 | `late_delivery_predictions.csv` | Late-risk score per test order, written by the notebook |
 | `docs/Olist_Final_Report.pdf` | The written report for the course |
+| `docs/Olist_Late_Delivery_ML_Explained.pdf` | The explained notebook rendered with all its outputs, for reading without Jupyter |
 | `docs/Olist_Project_Documentation.pdf` | Project documentation, in English: one section per marking-sheet item, every part explained end to end |
 | `docs/Olist_Project_Documentation_Arabic.pdf` | The same document with the explanations in Egyptian Arabic (technical terms in English) |
 | `screenshots/` | Dataset, SSMS schema and SSIS package screenshots used in the report |
